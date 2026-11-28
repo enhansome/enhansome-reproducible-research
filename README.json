@@ -69,8 +69,8 @@
                 "id": 1423681242,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-21T18:52:08Z",
-                "open_issues": 14,
+                "last_commit": "2026-11-28T19:27:17Z",
+                "open_issues": 6,
                 "owner": "hayagrivai-labs",
                 "repo": "sciproof",
                 "stars": 13,
@@ -111,7 +111,7 @@
                 "id": 1340747000,
                 "language": "Mojo",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T22:22:23Z",
+                "last_commit": "2026-11-28T21:38:17Z",
                 "open_issues": 1,
                 "owner": "mojolearn",
                 "repo": "mojolearn",
@@ -445,7 +445,7 @@
                 "open_issues": 3,
                 "owner": "Continuum-AI-Corp",
                 "repo": "OrcaReplay",
-                "stars": 1242,
+                "stars": 1247,
                 "topics": [
                   "agent-debugging",
                   "agent-tracing",
@@ -482,7 +482,7 @@
                 "open_issues": 0,
                 "owner": "Continuum-AI-Corp",
                 "repo": "OrcaPromptVault",
-                "stars": 489,
+                "stars": 555,
                 "topics": [
                   "agent-harness",
                   "ai-agents",
@@ -892,11 +892,11 @@
             "id": 26898879,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-27T19:03:31Z",
+            "last_commit": "2026-11-28T17:38:19Z",
             "open_issues": 171,
             "owner": "awesomedata",
             "repo": "awesome-public-datasets",
-            "stars": 80532,
+            "stars": 80544,
             "topics": [
               "aaron-swartz",
               "awesome-public-datasets",
@@ -919,10 +919,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T13:56:23Z",
-            "open_issues": 100,
+            "open_issues": 102,
             "owner": "veggiemonk",
             "repo": "awesome-docker",
-            "stars": 37309,
+            "stars": 37310,
             "topics": [
               "awesome",
               "awesome-list",
@@ -962,7 +962,7 @@
             "open_issues": 33,
             "owner": "pditommaso",
             "repo": "awesome-pipeline",
-            "stars": 6636,
+            "stars": 6635,
             "topics": [
               "awesome-list",
               "workflow"
@@ -1158,7 +1158,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:37:43.464Z",
+    "last_updated": "2026-11-28T21:39:13.211Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of reproducible research case studies, projects, tutorials, and media",
