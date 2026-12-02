@@ -69,8 +69,8 @@
                 "id": 1423681242,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:38:12Z",
-                "open_issues": 7,
+                "last_commit": "2026-12-01T16:06:44Z",
+                "open_issues": 9,
                 "owner": "hayagrivai-labs",
                 "repo": "sciproof",
                 "stars": 13,
@@ -111,7 +111,7 @@
                 "id": 1340747000,
                 "language": "Mojo",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T04:34:42Z",
+                "last_commit": "2026-12-02T11:44:50Z",
                 "open_issues": 1,
                 "owner": "mojolearn",
                 "repo": "mojolearn",
@@ -445,7 +445,7 @@
                 "open_issues": 3,
                 "owner": "Continuum-AI-Corp",
                 "repo": "OrcaReplay",
-                "stars": 1257,
+                "stars": 1269,
                 "topics": [
                   "agent-debugging",
                   "agent-tracing",
@@ -482,7 +482,7 @@
                 "open_issues": 0,
                 "owner": "Continuum-AI-Corp",
                 "repo": "OrcaPromptVault",
-                "stars": 623,
+                "stars": 666,
                 "topics": [
                   "agent-harness",
                   "ai-agents",
@@ -755,7 +755,7 @@
             "id": 1219809014,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T17:26:17Z",
+            "last_commit": "2026-12-01T11:21:40Z",
             "open_issues": 0,
             "owner": "falsify-dev",
             "repo": "falsify",
@@ -845,7 +845,7 @@
             "open_issues": 51,
             "owner": "jupyter",
             "repo": "jupyter",
-            "stars": 15359,
+            "stars": 15362,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:17.439Z"
@@ -892,11 +892,11 @@
             "id": 26898879,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-30T22:42:00Z",
-            "open_issues": 172,
+            "last_commit": "2026-12-02T07:01:55Z",
+            "open_issues": 173,
             "owner": "awesomedata",
             "repo": "awesome-public-datasets",
-            "stars": 80586,
+            "stars": 80608,
             "topics": [
               "aaron-swartz",
               "awesome-public-datasets",
@@ -922,7 +922,7 @@
             "open_issues": 103,
             "owner": "veggiemonk",
             "repo": "awesome-docker",
-            "stars": 37320,
+            "stars": 37330,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1011,7 +1011,7 @@
             "id": 101582879,
             "language": null,
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-11-30T04:33:27Z",
+            "last_commit": "2026-12-01T12:22:36Z",
             "open_issues": 19,
             "owner": "markusschanta",
             "repo": "awesome-jupyter",
@@ -1050,7 +1050,7 @@
             "open_issues": 37,
             "owner": "semantalytics",
             "repo": "awesome-semantic-web",
-            "stars": 1714,
+            "stars": 1716,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1079,7 +1079,7 @@
             "open_issues": 29,
             "owner": "j-andrews7",
             "repo": "awesome-bioinformatics-benchmarks",
-            "stars": 368,
+            "stars": 369,
             "topics": [
               "benchmarking-study",
               "bioinformatics",
@@ -1158,7 +1158,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:35:53.935Z",
+    "last_updated": "2026-12-02T12:23:15.571Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of reproducible research case studies, projects, tutorials, and media",
@@ -1167,10 +1167,10 @@
       "language": "Python",
       "license": null,
       "last_commit": "2026-11-13T14:08:56Z",
-      "open_issues": 36,
+      "open_issues": 37,
       "owner": "leipzig",
       "repo": "awesome-reproducible-research",
-      "stars": 416,
+      "stars": 417,
       "topics": [
         "awesome",
         "awesome-list",
